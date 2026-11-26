@@ -1,4 +1,4 @@
-> **Research companion v1.0.3 · Manuscript V6.5**
+> **Research companion v1.0.4 · Manuscript V6.5**
 
 # Recovering image-embedded header fields from hybrid clinical PDF reports
 
@@ -43,7 +43,11 @@ On the 40 test reports, tuned Docling and RapidOCR 3 recovered means of 13.350 a
 
 The field-validation rules were examined retrospectively. The first whitelist run and its repeat gave different results. The report-level test set supports conclusions about this synthetic report family. These data have no clinical deployment validation.
 
-Citation metadata are in `CITATION.cff`. Rights and attribution are described in [RIGHTS.md](RIGHTS.md).
+Citation metadata are in `CITATION.cff`.
+
+## Licence
+
+The authors' code, data, benchmark, figures, tables, records and documentation are released under the [MIT licence](LICENSE). Third-party fonts, model documentation and model files keep their own terms; see [RIGHTS.md](RIGHTS.md).
 
 ## V6.5-aligned materials
 

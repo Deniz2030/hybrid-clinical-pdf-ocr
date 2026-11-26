@@ -1,4 +1,22 @@
+# Release v1.0.4 — line-ending repair and open licensing
+
+This release is aligned with manuscript V6.5. No scientific content, result, table or figure is changed.
+
+## Checksum repair
+
+During the first GitHub upload, automatic line-ending conversion (CRLF to LF) changed the bytes, and therefore the SHA-256 checksums, of 32 CSV and JSON files listed in `REPOSITORY_MANIFEST.csv`. Their scientific content was unchanged. The original CRLF bytes have been restored and now match the recorded checksums. A `.gitattributes` file (`* -text`) disables line-ending conversion so the files are stored byte-for-byte. `python -B reproduce.py verify` passes for all distributed files, prepared study files and archive members.
+
+## Licensing
+
+The MIT licence added when the GitHub repository was created conflicted with the copyright-reserved statement in `RIGHTS.md`. The authors have agreed to make the research materials openly available under the MIT licence. It covers the authors' original code, data, benchmark, figures, tables, records and documentation. Third-party fonts, model documentation and model files keep their own terms (`RIGHTS.md`).
+
+`LICENSE`, `RIGHTS.md`, `README.md`, `CITATION.cff` and `REPOSITORY_MANIFEST.csv` were updated accordingly. The manuscript should identify release v1.0.4 and its public URL.
+
+---
+
 # Release v1.0.3 — public companion cleanup
+
+*Historical entry. Its licensing statement is superseded by release v1.0.4 (MIT).*
 
 This release is aligned with manuscript V6.5. The repository is prepared for public distribution, subject to rights-holder authorization; no new reuse licence is granted.
 

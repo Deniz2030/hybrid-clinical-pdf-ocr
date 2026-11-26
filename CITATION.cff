@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "Please cite this companion repository together with the associated manuscript. Identify the version used."
 title: "Hybrid clinical PDF reports: synthetic benchmark, OCR predictions and evaluation code"
 type: software
-version: "1.0.3"
+version: "1.0.4"
+license: MIT
+repository-code: "https://github.com/Deniz2030/hybrid-clinical-pdf-ocr"
 authors:
   - family-names: "Deniz"
     given-names: "Coşkun"
