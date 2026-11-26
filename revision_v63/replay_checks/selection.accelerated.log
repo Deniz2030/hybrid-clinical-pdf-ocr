@@ -1,0 +1,3 @@
+1000 character and token sequence pairs match original; RapidFuzz 3.14.3
+2,250 paired archived cases checked, with 1,050 identical payloads and 2,060 identical transcriptions.
+Both passes verified for 192 regional Tesseract, 16 full-page, 16 + 16 RapidOCR, 32 EasyOCR and 18 Docling configurations. All 64 Figure 3 values verified.

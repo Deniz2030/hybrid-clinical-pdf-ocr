@@ -1,0 +1,7 @@
+﻿Method,Accuracy before (%),After automatic correction (%),Corrected (wrong),Caught errors,False alarms,Undetected errors,Reports to review
+RapidOCR ONNX Runtime 1.2.3,68.2,69.0,21 (0),68,16,102,36 of 40
+RapidOCR 3.10.0,89.8,90.7,7 (0),33,2,21,25 of 40
+EasyOCR 1.7.2,62.2,60.3,35 (0),168,46,24,40 of 40
+Docling 2.150.1,89.3,89.8,8 (0),35,5,21,27 of 40
+Tesseract region,72.8,84.2,70 (0),91,2,2,40 of 40
+Tesseract full-page,73.3,84.5,74 (0),82,7,4,40 of 40

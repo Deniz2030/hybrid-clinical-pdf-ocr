@@ -1,0 +1,83 @@
+[1] International Organization for Standardization (2020) ISO 32000-2:2020. Document management—Portable document format—Part 2: PDF 2.0. ISO, Geneva. https://www.iso.org/standard/75839.html. Accessed 18 November 2026
+
+[2] Bast H, Korzen C (2017) A benchmark and evaluation for text extraction from PDF. In: Proceedings of the ACM/IEEE joint conference on digital libraries (JCDL), Toronto, 10 pp. https://doi.org/10.1109/JCDL.2017.7991564
+
+[3] Ouyang L, Qu Y, Zhou H, Zhu J, Zhang R, Lin Q, Wang B, Zhao Z, Jiang M, Zhao X, Shi J, Wu F, Chu P, Liu M, Li Z, Xu C, Zhang B, Shi B, Tu Z, He C (2025) OmniDocBench: benchmarking diverse PDF document parsing with comprehensive annotations. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition (CVPR), Nashville, pp 24838–24848. https://doi.org/10.1109/CVPR52734.2025.02313
+
+[4] Jaume G, Ekenel HK, Thiran J-P (2019) FUNSD: a dataset for form understanding in noisy scanned documents. In: Proceedings of the international conference on document analysis and recognition workshops (ICDARW), Sydney, vol 2, pp 1–6. https://doi.org/10.1109/ICDARW.2019.10029
+
+[5] Smith R (2007) An overview of the Tesseract OCR engine. In: Proceedings of the ninth international conference on document analysis and recognition (ICDAR), Curitiba, pp 629–633. https://doi.org/10.1109/ICDAR.2007.4376991
+
+[6] Hochreiter S, Schmidhuber J (1997) Long short-term memory. Neural Comput 9:1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735
+
+[7] Breuel TM, Ul-Hasan A, Al-Azawi MA, Shafait F (2013) High-performance OCR for printed English and Fraktur using LSTM networks. In: Proceedings of the 12th international conference on document analysis and recognition (ICDAR), Washington, DC, pp 683–687. https://doi.org/10.1109/ICDAR.2013.140
+
+[8] Tesseract OCR contributors (n.d.) Tesseract OCR documentation. https://tesseract-ocr.github.io/tessdoc/. Accessed 18 November 2026
+
+[9] Otsu N (1979) A threshold selection method from gray-level histograms. IEEE Trans Syst Man Cybern 9:62–66. https://doi.org/10.1109/TSMC.1979.4310076
+
+[10] Sauvola J, Pietikäinen M (2000) Adaptive document image binarization. Pattern Recognit 33:225–236. https://doi.org/10.1016/S0031-3203(99)00055-2
+
+[11] Niblack W (1986) An introduction to digital image processing. Prentice-Hall, Englewood Cliffs
+
+[12] Baek Y, Lee B, Han D, Yun S, Lee H (2019) Character region awareness for text detection. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition (CVPR), Long Beach, pp 9365–9374 (CVF pagination). https://doi.org/10.1109/CVPR.2019.00959
+
+[13] Shi B, Bai X, Yao C (2017) An end-to-end trainable neural network for image-based sequence recognition and its application to scene text recognition. IEEE Trans Pattern Anal Mach Intell 39:2298–2304. https://doi.org/10.1109/TPAMI.2016.2646371
+
+[14] Jaided AI (n.d.) EasyOCR: ready-to-use OCR with 80+ supported languages. https://github.com/JaidedAI/EasyOCR. Accessed 18 November 2026
+
+[15] Mindee (n.d.) docTR: document text recognition. https://github.com/mindee/doctr. Accessed 18 November 2026
+
+[16] Li M, Lv T, Chen J, Cui L, Lu Y, Florencio D, Zhang C, Li Z, Wei F (2023) TrOCR: transformer-based optical character recognition with pre-trained models. Proc AAAI Conf Artif Intell 37:13094–13102. https://doi.org/10.1609/aaai.v37i11.26538
+
+[17] OCRmyPDF contributors (n.d.) OCRmyPDF: adds an OCR text layer to scanned PDF files. https://github.com/ocrmypdf/OCRmyPDF. Accessed 18 November 2026
+
+[18] Paruchuri V (n.d.) Marker: document conversion software. Datalab project repository. https://github.com/datalab-to/marker. Accessed 26 November 2026
+
+[19] Pfitzmann B, Auer C, Dolfi M, Nassar AS, Staar P (2022) DocLayNet: a large human-annotated dataset for document-layout segmentation. In: Proceedings of the 28th ACM SIGKDD conference on knowledge discovery and data mining, Washington, DC, pp 3743–3751. https://doi.org/10.1145/3534678.3539043
+
+[20] Nassar A, Livathinos N, Lysak M, Staar P (2022) TableFormer: table structure understanding with transformers. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition (CVPR), New Orleans, pp 4614–4623 (CVF pagination). https://doi.org/10.1109/CVPR52688.2022.00457
+
+[21] Xu Y, Li M, Cui L, Huang S, Wei F, Zhou M (2020) LayoutLM: pre-training of text and layout for document image understanding. In: Proceedings of the 26th ACM SIGKDD international conference on knowledge discovery and data mining, pp 1192–1200. https://doi.org/10.1145/3394486.3403172
+
+[22] Huang Y, Lv T, Cui L, Lu Y, Wei F (2022) LayoutLMv3: pre-training for document AI with unified text and image masking. In: Proceedings of the 30th ACM international conference on multimedia, Lisboa, pp 4083–4091. https://doi.org/10.1145/3503161.3548112
+
+[23] van Strien D, Beelen K, Coll Ardanuy M, Hosseini K, McGillivray B, Colavizza G (2020) Assessing the impact of OCR quality on downstream NLP tasks. In: Proceedings of the 12th international conference on agents and artificial intelligence (ICAART), Valletta, vol 1, pp 484–496. https://doi.org/10.5220/0009169004840496
+
+[24] Biondich PG, Overhage JM, Dexter PR, Downs SM, Lemmon L, McDonald CJ (2002) A modern optical character recognition system in a real world clinical setting: some accuracy and feasibility observations. Proc AMIA Symp:56–60
+
+[25] Rasmussen LV, Peissig PL, McCarty CA, Starren J (2012) Development of an optical character recognition pipeline for handwritten form fields from an electronic health record. J Am Med Inform Assoc 19:e90–e95. https://doi.org/10.1136/amiajnl-2011-000182
+
+[26] Ma M-W, Gao X-S, Zhang Z-Y, Shang S-Y, Jin L, Liu P-L, Lv F, Ni W, Han Y-C, Zong H (2023) Extracting laboratory test information from paper-based reports. BMC Med Inform Decis Mak 23:251. https://doi.org/10.1186/s12911-023-02346-6
+
+[27] Wang Y, Wang L, Rastegar-Mojarad M, Moon S, Shen F, Afzal N, Liu S, Zeng Y, Mehrabi S, Sohn S, Liu H (2018) Clinical information extraction applications: a literature review. J Biomed Inform 77:34–49. https://doi.org/10.1016/j.jbi.2017.11.011
+
+[28] Truhn D, Loeffler CML, Müller-Franzes G, Nebelung S, Hewitt KJ, Brandner S, Bressem KK, Foersch S, Kather JN (2024) Extracting structured information from unstructured histopathology reports using generative pre-trained transformer 4 (GPT-4). J Pathol 262:310–319. https://doi.org/10.1002/path.6232
+
+[29] Lainsa M, Aguirre J, Hyeyoon M, Yejun W, Jang W, Eun Park J, Chul Cha W (2026) Synthetic medical document generation pipeline (MedDocSynth) for optical character recognition: development and validation study on Korean clinical documents. JMIR Med Inform 14:e91313. https://doi.org/10.2196/91313
+
+[30] Kim G, Hong T, Yim M, Nam J, Park J, Yim J, Hwang W, Yun S, Han D, Park S (2022) OCR-free document understanding transformer. In: Computer vision—ECCV 2022. Lecture notes in computer science, vol 13688. Springer, Cham, pp 498–517. https://doi.org/10.1007/978-3-031-19815-1_29
+
+[31] Blecher L, Cucurull Preixens G, Scialom T, Stojnic R (2024) Nougat: neural optical understanding for academic documents. In: Proceedings of the international conference on learning representations (ICLR). https://proceedings.iclr.cc/paper_files/paper/2024/hash/a39a9aceda771cded859ae7560530e09-Abstract-Conference.html
+
+[32] Nassar A, Omenetti M, Lysak M, Livathinos N, Auer C, Morin L, de Lima RT, Kim Y, Gurbuz AS, Dolfi M, Staar PWJ (2025) SmolDocling: an ultra-compact vision-language model for end-to-end multi-modal document conversion. In: Proceedings of the IEEE/CVF international conference on computer vision (ICCV), Honolulu, pp 21972–21983. https://doi.org/10.1109/ICCV51701.2025.02040
+
+[33] IBM Research (n.d.) Granite-Docling-258M. https://huggingface.co/ibm-granite/granite-docling-258M. Accessed 18 November 2026
+
+[34] Poznanski J, Lo K, Soldaini L (2026) The olmOCR project: building fully open OCR using VLMs. In: Proceedings of the 64th annual meeting of the association for computational linguistics (vol 3: system demonstrations), San Diego, pp 626–635. https://doi.org/10.18653/v1/2026.acl-demo.62
+
+[35] Mosteller RD (1987) Simplified calculation of body-surface area. N Engl J Med 317:1098. https://doi.org/10.1056/NEJM198710223171717
+
+[36] Levenshtein VI (1966) Binary codes capable of correcting deletions, insertions, and reversals. Sov Phys Dokl 10:707–710
+
+[37] Efron B, Tibshirani RJ (1993) An introduction to the bootstrap. Chapman & Hall, New York
+
+[38] Friedman M (1937) The use of ranks to avoid the assumption of normality implicit in the analysis of variance. J Am Stat Assoc 32:675–701. https://doi.org/10.1080/01621459.1937.10503522
+
+[39] Kendall MG, Babington Smith B (1939) The problem of m rankings. Ann Math Stat 10:275–287. https://doi.org/10.1214/aoms/1177732186
+
+[40] Wilcoxon F (1945) Individual comparisons by ranking methods. Biom Bull 1:80–83. https://doi.org/10.2307/3001968
+
+[41] Holm S (1979) A simple sequentially rejective multiple test procedure. Scand J Stat 6:65–70. https://doi.org/10.2307/4615733. Stable record: https://www.jstor.org/stable/4615733
+
+[42] Pratt JW (1959) Remarks on zeros and ties in the Wilcoxon signed rank procedures. J Am Stat Assoc 54:655–667. https://doi.org/10.1080/01621459.1959.10501526

@@ -1,0 +1,5 @@
+﻿condition,paired_H11_H20_reports,mean_change_in_fields_out_of_15,bootstrap_95_low,bootstrap_95_high,two_sided_exact_p,holm_p
+blur,10,0.0,-0.6,0.6,1.0,1
+combined,10,-4.8,-5.8,-3.6,0.001953125,0.0078125
+down50,10,-5.7,-6.6,-4.8,0.001953125,0.0078125
+jpeg20,10,-0.5,-1.5,0.3,0.5,1

@@ -1,0 +1,6 @@
+﻿figure,file,width,height,rgb_sha256,matches_manuscript
+1,Fig1.tiff,4277,1684,38e6c02c155221d5ef6aefce53086e936055f39fba339a0f33734a3a9284f902,True
+2,Fig2.tiff,4398,1517,4f4fe47854748051f1f57cb0146728b848fa045f63d9032ea796ae5672ccabd8,True
+3,Fig3_fresh_selection.tiff,4080,1194,690129ea42e4fd105bbc2cc34efd4aa9ddc59ebbdc957c5b18eced627482c86e,True
+4,Fig4_fresh_fields.tiff,4080,1608,7b9d4d928a5eb30ad3d1767a05ddf113479353d89155c20cbbed2ea20f1cc1ae,True
+5,Fig5_fresh_supplementary.tiff,4080,1776,2c1ffac8e5c350db7240f639b7255f2c512f947650f7c723ab6542e5033a6943,True

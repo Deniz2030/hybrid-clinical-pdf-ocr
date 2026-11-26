@@ -1,0 +1,12 @@
+﻿platform,number_of_reports,Method,Exact fields (95% CI),Lenient fields,CER (%),Cells (%),"Time, median (IQR)"
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,Hybrid pipeline (RapidOCR 3),13.28 (12.95–13.60),14.10,1.9,100.0,2.57 (2.39–2.70) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,Hybrid pipeline (Tesseract),12.30 (12.12–12.47),12.40,5.7,100.0,928 (873–962) ms
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Region OCR, RapidOCR 3",13.28 (12.95–13.60),14.10,1.9,–,2.67 (2.46–2.93) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Region OCR, Tesseract",12.30 (12.12–12.47),12.40,5.7,–,921 (881–954) ms
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Region OCR, RapidOCR 1.2",10.15 (9.72–10.55),10.78,4.0,–,2.38 (2.25–2.50) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Region OCR, EasyOCR",9.78 (9.03–10.45),11.57,4.4,–,20.7 (20.3–21.1) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Full-page OCR, Tesseract",12.38 (12.20–12.55),12.38,12.6,99.96,4.85 (4.68–4.93) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Docling, tuned",13.32 (12.95–13.68),14.15,1.8,96.4,38.7 (37.8–39.5) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",29,"Docling, tuned, no table model ‡",13.24,14.17,1.8,–,6.49 (5.96–11.09) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,"Docling, tuned, image input",12.75 (12.35–13.15),13.85,1.6,–,4.69 (4.39–5.02) s
+"Original Windows 11, 20 logical processors, Python 3.13.0",40,Text-layer parser,0.00 (0.00–0.00),0.00,100.0,100.0,19 (17–20) ms

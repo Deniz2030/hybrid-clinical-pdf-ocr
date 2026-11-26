@@ -1,0 +1,35 @@
+﻿panel,model,condition,fields_exact_mean,ci95_low,ci95_high,n_reports
+tesseract_ablation,Tesseract,English,9.825,9.625,10.025,40
+tesseract_ablation,Tesseract,Turkish,11.75,11.5,12.0,40
+tesseract_ablation,Tesseract,Eng+Tur,11.3,11.025,11.575,40
+tesseract_ablation,Tesseract,grey,11.75,11.5,12.0,40
+tesseract_ablation,Tesseract,fixed160,11.175,10.875,11.475,40
+tesseract_ablation,Tesseract,otsu,11.4,11.1,11.7,40
+tesseract_ablation,Tesseract,sauvola,11.65,11.25,12.025,40
+tesseract_ablation,Tesseract,niblack,9.625,8.975,10.275,40
+tesseract_ablation,Tesseract,gridremoval,9.25,8.725,9.8,40
+tesseract_ablation,Tesseract,whitelist,12.025,11.75,12.3,40
+robustness,Tesseract,clean,11.75,11.5,12.0,40
+robustness,Tesseract,blur,10.825,10.475,11.15,40
+robustness,Tesseract,combined,4.025,3.4,4.65,40
+robustness,Tesseract,down50,6.375,5.8,6.9,40
+robustness,Tesseract,down67,10.625,10.225,11.0,40
+robustness,Tesseract,jpeg20,10.925,10.65,11.2,40
+robustness,Tesseract,jpeg50,11.7,11.45,11.95,40
+robustness,Tesseract,noise,11.925,11.625,12.225,40
+robustness,RapidOCR 1.2.3,clean,10.15,9.7,10.575,40
+robustness,RapidOCR 1.2.3,blur,5.05,4.225,5.875,40
+robustness,RapidOCR 1.2.3,combined,1.325,0.85,1.8,40
+robustness,RapidOCR 1.2.3,down50,2.975,2.3,3.7,40
+robustness,RapidOCR 1.2.3,down67,3.75,2.975,4.5,40
+robustness,RapidOCR 1.2.3,jpeg20,5.2,4.6,5.775,40
+robustness,RapidOCR 1.2.3,jpeg50,8.475,7.875,9.075,40
+robustness,RapidOCR 1.2.3,noise,9.75,9.225,10.25,40
+robustness,RapidOCR 3.10.0,clean,13.275,12.95,13.6,40
+robustness,RapidOCR 3.10.0,blur,11.9,11.4,12.375,40
+robustness,RapidOCR 3.10.0,combined,6.95,6.275,7.6,40
+robustness,RapidOCR 3.10.0,down50,3.925,3.025,4.8,40
+robustness,RapidOCR 3.10.0,down67,6.825,5.825,7.8,40
+robustness,RapidOCR 3.10.0,jpeg20,12.825,12.375,13.275,40
+robustness,RapidOCR 3.10.0,jpeg50,12.825,12.225,13.4,40
+robustness,RapidOCR 3.10.0,noise,13.1,12.7,13.5,40

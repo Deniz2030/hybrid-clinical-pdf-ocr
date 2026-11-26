@@ -1,0 +1,52 @@
+{
+  "selection_reports": [
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10"
+  ],
+  "weights_sha256": {
+    "eng": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "tur": "7393381111e1152420fc4092cb44eef4237580d21b92bf30d7d221aad192c6b7"
+  },
+  "cohorts": {
+    "first": {
+      "raw_cases": 480,
+      "tur_vs_bilingual_same_payload": 160,
+      "tur_vs_bilingual_same_transcription": 160,
+      "pairs": 160,
+      "records_with_fractional_confidence_by_language": {
+        "eng": 0,
+        "tur": 160,
+        "eng+tur": 160
+      },
+      "winner": "tess|2|11|tur|0",
+      "winner_mean": 12.2,
+      "winner_cer": 0.14162172942997292
+    },
+    "uniform_direct": {
+      "raw_cases": 480,
+      "tur_vs_bilingual_same_payload": 0,
+      "tur_vs_bilingual_same_transcription": 0,
+      "pairs": 160,
+      "records_with_fractional_confidence_by_language": {
+        "eng": 160,
+        "tur": 160,
+        "eng+tur": 160
+      },
+      "winner": "tess|2|11|tur|0",
+      "winner_mean": 12.2,
+      "winner_cer": 0.14162172942997292
+    }
+  },
+  "first_pass_source": "Earlier CPU selection_raw/tess and archived score file.",
+  "interpretation": "First-pass bilingual outputs equal the corresponding Turkish-only outputs. First-pass confidence precision also varied by language. The first selection log predates the English-file acquisition and later English retry logs. The actual command diagnostics for every initial invocation were not retained.",
+  "reporting": "Figure 3 uses the completed uniform direct-TSV CPU grid with English and Turkish weights present. The first grid and independent selection-only scores are retained.",
+  "figure_cohort": "uniform_direct"
+}

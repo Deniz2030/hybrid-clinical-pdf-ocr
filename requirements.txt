@@ -1,0 +1,7 @@
+# Saved-output replay; tested with CPython 3.12.14 on Linux.
+numpy==2.3.5
+scipy==1.17.0
+PyMuPDF==1.26.6
+Pillow==13.0.0
+matplotlib==3.10.8
+python-docx==1.2.0

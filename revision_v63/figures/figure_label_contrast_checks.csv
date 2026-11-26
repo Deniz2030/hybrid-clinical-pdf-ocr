@@ -1,0 +1,155 @@
+﻿figure,panel,row_zero_based,column_zero_based,label,ink,sRGB_contrast_ratio
+3,"Region, English",0,0,8.1,black,7.768174487538637
+3,"Region, English",0,1,8.3,black,7.503862832692736
+3,"Region, English",0,2,8.5,black,7.217773979236006
+3,"Region, English",0,3,8.4,black,7.324815927503121
+3,"Region, English",1,0,8.5,black,7.217773979236006
+3,"Region, English",1,1,8.4,black,7.324815927503121
+3,"Region, English",1,2,9.2,black,6.313707863915457
+3,"Region, English",1,3,9.6,black,5.871131463046955
+3,"Region, English",2,0,8.9,black,6.724902813341232
+3,"Region, English",2,1,9.0,black,6.625872969739493
+3,"Region, English",2,2,9.2,black,6.313707863915457
+3,"Region, English",2,3,8.9,black,6.724902813341232
+3,"Region, English",3,0,8.4,black,7.324815927503121
+3,"Region, English",3,1,8.4,black,7.324815927503121
+3,"Region, English",3,2,9.4,black,6.090366468491086
+3,"Region, English",3,3,9.0,black,6.625872969739493
+3,"Region, Turkish",0,0,9.9,black,5.522286649416364
+3,"Region, Turkish",0,1,10.1,black,5.258705925786692
+3,"Region, Turkish",0,2,10.8,white,4.6359777902169546
+3,"Region, Turkish",0,3,10.4,black,4.948168880973302
+3,"Region, Turkish",1,0,11.1,white,5.000906988103348
+3,"Region, Turkish",1,1,11.2,white,5.129511993856211
+3,"Region, Turkish",1,2,11.7,white,5.6968285956522715
+3,"Region, Turkish",1,3,12.2,white,6.425312404683167
+3,"Region, Turkish",2,0,11.0,white,4.875830794333218
+3,"Region, Turkish",2,1,11.0,white,4.875830794333218
+3,"Region, Turkish",2,2,11.2,white,5.129511993856211
+3,"Region, Turkish",2,3,10.5,black,4.8266782672061135
+3,"Region, Turkish",3,0,11.2,white,5.129511993856211
+3,"Region, Turkish",3,1,11.0,white,4.875830794333218
+3,"Region, Turkish",3,2,11.4,white,5.330533616033135
+3,"Region, Turkish",3,3,9.8,black,5.59430805740131
+3,"Region, both",0,0,10.1,black,5.258705925786692
+3,"Region, both",0,1,10.2,black,5.130822430951547
+3,"Region, both",0,2,10.9,white,4.80997672405893
+3,"Region, both",0,3,10.8,white,4.6359777902169546
+3,"Region, both",1,0,10.2,black,5.130822430951547
+3,"Region, both",1,1,10.1,black,5.258705925786692
+3,"Region, both",1,2,11.0,white,4.875830794333218
+3,"Region, both",1,3,11.4,white,5.330533616033135
+3,"Region, both",2,0,10.5,black,4.8266782672061135
+3,"Region, both",2,1,10.4,black,4.948168880973302
+3,"Region, both",2,2,10.5,black,4.8266782672061135
+3,"Region, both",2,3,10.3,black,5.07221574288977
+3,"Region, both",3,0,10.2,black,5.130822430951547
+3,"Region, both",3,1,10.1,black,5.258705925786692
+3,"Region, both",3,2,10.9,white,4.80997672405893
+3,"Region, both",3,3,10.0,black,5.389188405289904
+3,"Full page, Turkish",0,0,10.7,black,4.6449359073368255
+3,"Full page, Turkish",0,1,10.8,white,4.6359777902169546
+3,"Full page, Turkish",0,2,11.8,white,5.857969666312888
+3,"Full page, Turkish",0,3,11.4,white,5.330533616033135
+3,"Full page, Turkish",1,0,10.9,white,4.80997672405893
+3,"Full page, Turkish",1,1,10.9,white,4.80997672405893
+3,"Full page, Turkish",1,2,11.9,white,6.006827679471966
+3,"Full page, Turkish",1,3,11.8,white,5.857969666312888
+3,"Full page, Turkish",2,0,10.0,black,5.389188405289904
+3,"Full page, Turkish",2,1,10.5,black,4.8266782672061135
+3,"Full page, Turkish",2,2,10.5,black,4.8266782672061135
+3,"Full page, Turkish",2,3,10.0,black,5.389188405289904
+3,"Full page, Turkish",3,0,8.6,black,7.140099502719451
+3,"Full page, Turkish",3,1,8.8,black,6.808540087607442
+3,"Full page, Turkish",3,2,10.1,black,5.258705925786692
+3,"Full page, Turkish",3,3,7.6,black,8.538898826059793
+4,held-out fields,0,0,0,black,19.9107590705793
+4,held-out fields,0,1,16,black,8.634603152660555
+4,held-out fields,0,2,34,white,9.599838422466659
+4,held-out fields,0,3,37,white,11.087092005497382
+4,held-out fields,0,4,37,white,11.087092005497382
+4,held-out fields,0,5,37,white,11.087092005497382
+4,held-out fields,0,6,32,white,8.754543065746443
+4,held-out fields,0,7,35,white,10.155796454951426
+4,held-out fields,0,8,0,black,19.9107590705793
+4,held-out fields,0,9,16,black,8.634603152660555
+4,held-out fields,0,10,36,white,10.613118862678036
+4,held-out fields,0,11,36,white,10.613118862678036
+4,held-out fields,0,12,40,white,12.757038494564325
+4,held-out fields,0,13,20,black,6.035862845303159
+4,held-out fields,0,14,30,white,7.912191862460425
+4,held-out fields,1,0,28,white,6.721508867366272
+4,held-out fields,1,1,38,white,11.72610560534874
+4,held-out fields,1,2,40,white,12.757038494564325
+4,held-out fields,1,3,40,white,12.757038494564325
+4,held-out fields,1,4,39,white,12.235113701119085
+4,held-out fields,1,5,39,white,12.235113701119085
+4,held-out fields,1,6,30,white,7.912191862460425
+4,held-out fields,1,7,40,white,12.757038494564325
+4,held-out fields,1,8,34,white,9.599838422466659
+4,held-out fields,1,9,36,white,10.613118862678036
+4,held-out fields,1,10,39,white,12.235113701119085
+4,held-out fields,1,11,37,white,11.087092005497382
+4,held-out fields,1,12,35,white,10.155796454951426
+4,held-out fields,1,13,34,white,9.599838422466659
+4,held-out fields,1,14,22,black,5.169924510010866
+4,held-out fields,2,0,36,white,10.613118862678036
+4,held-out fields,2,1,39,white,12.235113701119085
+4,held-out fields,2,2,32,white,8.754543065746443
+4,held-out fields,2,3,27,white,6.078208340122005
+4,held-out fields,2,4,35,white,10.155796454951426
+4,held-out fields,2,5,30,white,7.912191862460425
+4,held-out fields,2,6,29,white,7.252549490922854
+4,held-out fields,2,7,6,black,16.170937124029823
+4,held-out fields,2,8,21,black,5.586236104505346
+4,held-out fields,2,9,39,white,12.235113701119085
+4,held-out fields,2,10,32,white,8.754543065746443
+4,held-out fields,2,11,33,white,9.181788882843538
+4,held-out fields,2,12,26,white,5.649526520188792
+4,held-out fields,2,13,0,black,19.9107590705793
+4,held-out fields,2,14,6,black,16.170937124029823
+4,held-out fields,3,0,30,white,7.912191862460425
+4,held-out fields,3,1,39,white,12.235113701119085
+4,held-out fields,3,2,39,white,12.235113701119085
+4,held-out fields,3,3,38,white,11.72610560534874
+4,held-out fields,3,4,39,white,12.235113701119085
+4,held-out fields,3,5,36,white,10.613118862678036
+4,held-out fields,3,6,30,white,7.912191862460425
+4,held-out fields,3,7,40,white,12.757038494564325
+4,held-out fields,3,8,33,white,9.181788882843538
+4,held-out fields,3,9,36,white,10.613118862678036
+4,held-out fields,3,10,36,white,10.613118862678036
+4,held-out fields,3,11,39,white,12.235113701119085
+4,held-out fields,3,12,33,white,9.181788882843538
+4,held-out fields,3,13,35,white,10.155796454951426
+4,held-out fields,3,14,31,white,8.272455675597916
+4,held-out fields,4,0,40,white,12.757038494564325
+4,held-out fields,4,1,40,white,12.757038494564325
+4,held-out fields,4,2,40,white,12.757038494564325
+4,held-out fields,4,3,40,white,12.757038494564325
+4,held-out fields,4,4,40,white,12.757038494564325
+4,held-out fields,4,5,40,white,12.757038494564325
+4,held-out fields,4,6,15,black,9.374126022533963
+4,held-out fields,4,7,0,black,19.9107590705793
+4,held-out fields,4,8,38,white,11.72610560534874
+4,held-out fields,4,9,40,white,12.757038494564325
+4,held-out fields,4,10,38,white,11.72610560534874
+4,held-out fields,4,11,40,white,12.757038494564325
+4,held-out fields,4,12,22,black,5.169924510010866
+4,held-out fields,4,13,0,black,19.9107590705793
+4,held-out fields,4,14,37,white,11.087092005497382
+4,held-out fields,5,0,40,white,12.757038494564325
+4,held-out fields,5,1,39,white,12.235113701119085
+4,held-out fields,5,2,39,white,12.235113701119085
+4,held-out fields,5,3,40,white,12.757038494564325
+4,held-out fields,5,4,39,white,12.235113701119085
+4,held-out fields,5,5,40,white,12.757038494564325
+4,held-out fields,5,6,15,black,9.374126022533963
+4,held-out fields,5,7,4,black,17.417937104262755
+4,held-out fields,5,8,39,white,12.235113701119085
+4,held-out fields,5,9,40,white,12.757038494564325
+4,held-out fields,5,10,38,white,11.72610560534874
+4,held-out fields,5,11,40,white,12.757038494564325
+4,held-out fields,5,12,21,black,5.586236104505346
+4,held-out fields,5,13,0,black,19.9107590705793
+4,held-out fields,5,14,35,white,10.155796454951426

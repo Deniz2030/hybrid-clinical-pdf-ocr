@@ -1,0 +1,9 @@
+﻿Method,Settings searched (grid size),Selected
+Text-layer parser,PyMuPDF text with positions,–
+"Region OCR, Tesseract","enlargement ×1–×4; PSM 3, 4, 6, 11; eng, tur, eng+tur; confidence ≥ 0–80 (192)","×2, PSM 11, tur, ≥0"
+"Region OCR, RapidOCR 1.2 / 3",enlargement ×1–×4; score ≥ 0.5–0.9 (16 each),"×3, ≥ 0.5 / ×2, ≥ 0.7"
+"Region OCR, EasyOCR","enlargement ×1–×4; en, tr+en; confidence ≥ 0–0.7 (32)","×4, tr+en, ≥ 0.3"
+"Full-page OCR, Tesseract","150–400 dpi × PSM 3, 4, 6, 11 (16)","200 dpi, PSM 6, tur"
+OCRmyPDF,"--skip-text, --redo-ocr, --force-ocr",all reported
+Docling,OCR engine × OCR scale 2–4 × bitmap regions or full page (18),"rapidocr, scale 3, default"
+Hybrid pipeline,text layer + region OCR of the header image,as for region OCR
